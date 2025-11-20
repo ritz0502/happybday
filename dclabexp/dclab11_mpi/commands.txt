@@ -1,0 +1,6 @@
+sudo apt-get update
+sudo apt-get install mpich -y
+mpicc --version
+mpirun --version
+mpicc parallel_matrix_multiplication.c -o matrix_mpi
+mpirun -np 4 ./matrix_mpi

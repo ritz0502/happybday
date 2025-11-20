@@ -1,0 +1,12 @@
+for Token Ring Mutual Exclusion Algorithm:
+on 3 diff terminals: (replace ip)
+python node.py --id 0 --n 3 --nodes 10.10.45.12:5000, 10.10.45. 11: 5001,10.10.45.21:5002 -- initial
+python node.py --id 1 --n 3 --nodes 10.10.45.12:5000, 10.10.45. 11: 5001,10.10.45.21:5002
+python node.py --id 2 --n 3 --nodes 10.10.45.12:5000, 10.10.45. 11: 5001,10.10.45.21:5002
+
+
+for Centralized Mutual Exclusion Algorithm:
+python coordinator.py
+python client.py --id A --coord-ip 10.10.45.12 --coord-port 6000
+python client.py --id B --coord-ip 10.10.45.12 --coord-port 6000
+python client.py --id C --coord-ip 10.10.45.12 --coord-port 6000

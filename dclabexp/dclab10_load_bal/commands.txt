@@ -1,0 +1,18 @@
+commands:
+
+# Navigate to project folder
+# Build and start all containers
+docker compose up --build
+
+#in another terminal
+python3 load_test.py
+
+#for part 2
+docker stop app2
+
+#re run
+python3 load_test.py
+
+#for dynamic load balancing
+docker compose up --build --force-recreate
+python3 load_test.py

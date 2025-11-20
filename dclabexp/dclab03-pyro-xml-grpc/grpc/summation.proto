@@ -1,0 +1,10 @@
+syntax = "proto3";
+service Summation {
+ rpc SumNatural (Number) returns (Result);
+}
+message Number {
+ int32 n = 1;
+}
+message Result {
+ int64 value = 1;
+}

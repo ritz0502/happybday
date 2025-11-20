@@ -1,0 +1,9 @@
+load_balancer_demo/
+├── app/
+│   ├── app.py
+│   ├── Dockerfile
+│   └── requirements.txt
+├── nginx/
+│   └── nginx.conf
+├── load_test.py
+└── docker-compose.yml

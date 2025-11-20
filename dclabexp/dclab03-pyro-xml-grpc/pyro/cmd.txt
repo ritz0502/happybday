@@ -1,0 +1,3 @@
+- Python -m Pyro5.nameserver
+- python server.py
+- python client.py
